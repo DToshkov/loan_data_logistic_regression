@@ -1,0 +1,38 @@
+# Import NumPy for numerical calculations.
+import numpy as np
+
+# Import pandas for data loading and data manipulation.
+import pandas as pd
+
+# Import matplotlib for plotting graphs.
+import matplotlib.pyplot as plt
+
+# Import train_test_split for splitting the dataset into training and testing parts.
+from sklearn.model_selection import train_test_split
+
+# Import GridSearchCV for hyperparameter tuning.
+from sklearn.model_selection import GridSearchCV
+
+# Import StratifiedKFold for stratified cross validation.
+from sklearn.model_selection import StratifiedKFold
+
+# Import ColumnTransformer to preprocess categorical and numerical columns differently.
+from sklearn.compose import ColumnTransformer
+
+# Import OneHotEncoder to encode categorical columns.
+from sklearn.preprocessing import OneHotEncoder
+
+# Import StandardScaler to scale numerical features for Logistic Regression.
+from sklearn.preprocessing import StandardScaler
+
+# Import Pipeline to combine preprocessing and model training steps.
+from sklearn.pipeline import Pipeline
+
+# Import DecisionTreeClassifier for the Decision Tree model.
+from sklearn.tree import DecisionTreeClassifier
+
+# Import LogisticRegression for the Logistic Regression model.
+from sklearn.linear_model import LogisticRegression
+
+# Import performance metrics for model evaluation.
+from sklearn.metrics import accuracy_score, precision_score, recall_score, f1_score, roc_auc_score, confusion_matrix, classification_report
